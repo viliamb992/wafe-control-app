@@ -26,7 +26,7 @@ permissions:
   contents: read
 
 env:
-  VPK_VERSION: 1.2.158   # keep equal to the Velopack package in Directory.Packages.props
+  VPK_VERSION: 1.2.161   # keep equal to the Velopack package in Directory.Packages.props
 
 jobs:
   test:

@@ -14,6 +14,8 @@ Vibe coded with [Claude Code](https://claude.com/claude-code): the code, tests a
 | 🤖 Android 8+ | [android-v1.3.1](https://github.com/viliamb992/wafe-control-app/releases/tag/android-v1.3.1) | [![Release Android](https://github.com/viliamb992/wafe-control-app/actions/workflows/release-android.yml/badge.svg)](https://github.com/viliamb992/wafe-control-app/actions/workflows/release-android.yml) |
 | 🍎 iOS 15+ | – | Not released |
 
+The next planned Windows and Android release is **1.3.2**, with updated libraries.
+
 A release is **stable** when its tag has no suffix (`v1.1.0`, `android-v1.1.0`) and its release build passed. A suffix (`v1.2.0-beta.1`) publishes a pre-release. The badges show the result of each app's latest release build.
 
 ## Screenshots
@@ -77,9 +79,9 @@ src/
 Needed to build:
 
 - **.NET 10 SDK** (10.0.401 or later) with the **`maui-android` workload** (`dotnet workload install maui-android`). The solution includes the mobile app, so the workload is needed even for the Windows app.
-- **Windows 11** for the WinUI app. The Windows App SDK (2.5) comes from NuGet and is bundled self-contained, so no runtime installer is needed.
+- **Windows 11** for the WinUI app. The Windows App SDK (2.7) comes from NuGet and is bundled self-contained, so no runtime installer is needed.
 - **Android SDK and OpenJDK 21** for the Android app (Visual Studio's Android workload installs both), plus an emulator or a phone with USB debugging.
-- **Velopack's `vpk`** (`dotnet tool install -g vpk --version 1.2.158`, the same version as the Velopack package) to build the Windows installer and update packages locally; the release workflow installs it itself.
+- **Velopack's `vpk`** (`dotnet tool install -g vpk --version 1.2.161`, the same version as the Velopack package) to build the Windows installer and update packages locally; the release workflow installs it itself.
 - **A Mac with Xcode** for iOS builds.
 
 Optional:

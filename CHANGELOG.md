@@ -2,6 +2,10 @@
 
 What changed in each version. The release workflows copy a version's section into the GitHub release, and the Windows app shows it when it offers the update. Windows and Android are released separately (`v1.2.0`, `android-v1.2.0`) but share version numbers.
 
+## 1.3.2
+
+- **Updated libraries:** MAUI, Windows App SDK, Sentry, Microsoft Extensions, Serilog and test tooling.
+
 ## 1.3.1
 
 - **No internet at start:** when the app starts without internet (or the Wafe server doesn't answer), it no longer signs you out and asks for your password. A screen says there is no connection; you stay signed in, and the app connects on its own as soon as the connection is back. Retry tries at once; Sign out is there if you want a different account. A wrong or changed password still opens the sign-in form.
