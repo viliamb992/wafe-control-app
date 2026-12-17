@@ -10,7 +10,7 @@ Vibe coded with [Claude Code](https://claude.com/claude-code): the code, tests a
 
 | Platform | Version | Release build |
 | --- | --- | --- |
-| 🖥️ Windows 11 (x64, ARM64) | [v1.3.1](https://github.com/viliamb992/wafe-control-app/releases/tag/v1.3.1) | [![Release](https://github.com/viliamb992/wafe-control-app/actions/workflows/release.yml/badge.svg)](https://github.com/viliamb992/wafe-control-app/actions/workflows/release.yml) |
+| 🖥️ Windows 11 (x64, ARM64) | [v1.3.2](https://github.com/viliamb992/wafe-control-app/releases/tag/v1.3.2) | [![Release](https://github.com/viliamb992/wafe-control-app/actions/workflows/release.yml/badge.svg)](https://github.com/viliamb992/wafe-control-app/actions/workflows/release.yml) |
 | 🤖 Android 8+ | [android-v1.3.2](https://github.com/viliamb992/wafe-control-app/releases/tag/android-v1.3.2) | [![Release Android](https://github.com/viliamb992/wafe-control-app/actions/workflows/release-android.yml/badge.svg)](https://github.com/viliamb992/wafe-control-app/actions/workflows/release-android.yml) |
 | 🍎 iOS 15+ | – | Not released |
 
